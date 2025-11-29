@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mohamed Ibrahim | Future-Proof Network Architect</title>
+  <style>
+    :root {
+      --bg: #3d484f;
+      --surface: #585c62;
+      --text: #e0e6ed;
+      --text-secondary: #a0aab5;
+      --accent: #2af598; /* Radiant green-teal */
+      --accent-secondary: #0ff0f0;
+      --border: #3a3f47;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 3rem 5%;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 2.35rem;
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+      background: linear-gradient(90deg, var(--accent), var(--accent-secondary));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .tagline {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 2.1rem;
+      margin: 2.5rem 0;
+      border-left: 4px solid var(--accent);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .highlight-box h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    .highlight-text {
+      font-size: 1.13rem;
+      line-height: 1.7;
+      color: var(--text);
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.6rem;
+      margin: 1.8rem 0;
+    }
+
+    .stat-item {
+      flex: 1;
+      min-width: 160px;
+    }
+
+    .stat-value {
+      font-size: 1.75rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, var(--accent), var(--accent-secondary));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .stat-label {
+      font-size: 0.97rem;
+      color: var(--text-secondary);
+    }
+
+    .section {
+      margin: 3rem 0;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 1.3rem;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    p, li {
+      margin-bottom: 0.85rem;
+      color: var(--text);
+    }
+
+    ul {
+      padding-left: 1.5rem;
+      margin: 0.8rem 0 1.6rem;
+    }
+
+    li {
+      margin-bottom: 0.7rem;
+    }
+
+    strong {
+      color: var(--accent);
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.4rem;
+      margin-top: 1.5rem;
+      font-size: 1.07rem;
+    }
+
+    .contact-item a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 3.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.97rem;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 2rem 4%; }
+      h1 { font-size: 2rem; }
+      .stats { flex-direction: column; }
+      .contact-bar { flex-direction: column; gap: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mohamed Ibrahim</h1>
+    <p class="tagline">Future-Proof Network Architect | 12+ Years Hardening Multi-Vendor Carrier Infrastructure</p>
+  </header>
+
+  <div class="highlight-box">
+    <h2>My Selling Edge: I Future-Proof Solutions</h2>
+    <p class="highlight-text">
+      I don’t just deploy networks—I engineer them to evolve. By embedding automation, vendor-agnostic design, and proactive validation from day one, I ensure your infrastructure remains resilient, scalable, and cost-efficient for years beyond go-live.
+    </p>
+    <div class="stats">
+      <div class="stat-item">
+        <div class="stat-value"> More than 29</div>
+        <div class="stat-label">Multi-Vendor Deployments</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">99.999%</div>
+        <div class="stat-label">Sustained Uptime</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">$1.2M</div>
+        <div class="stat-label">OPEX Savings Realized</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Vendor Expertise</h2>
+    <p><strong>Cisco:</strong> IOS-XE/XR, NX-OS, ACI, DNA Center, ASR9k, Catalyst 9k, SD-WAN, EVPN-VXLAN</p>
+    <p><strong>Huawei:</strong> MA5600T, MA5800 XGS-PON OLTs, ONT management via OMCI/TR-069</p>
+    <p><strong>ZTE:</strong> C300/C600 PON platforms, CPE provisioning, ACS integration</p>
+    <p><strong>Nokia:</strong> ISAM FX/AX series, 7360 ISAM, fiber access validation</p>
+    <p><strong>FiberHome, Juniper, Arista:</strong> Interoperability testing, migration playbooks, ZTP workflows</p>
+  </div>
+
+  <div class="section">
+    <h2>Proven Impact Through Future-Proofing</h2>
+    <ul>
+      <li>Authored 45 vendor-agnostic acceptance-test plans for <strong>Huawei, ZTE, and Nokia</strong> CPE—rejected 3 non-compliant hardware lots pre-deployment, avoiding $1.2M in truck rolls</li>
+      <li>Deployed unified Ansible baseline across <strong>500+ nodes (Cisco, Huawei, ZTE)</strong> in 8 minutes—cut config drift by 30%</li>
+      <li>Led thermal/RF stress validation on <strong>XGS-PON & Wi-Fi 7 CPE (Nokia, FiberHome)</strong>—zero field failures after 45k-unit rollout</li>
+      <li>Integrated <strong>Cisco NSO</strong> with ISP BSS—provisioning time dropped from 45 min to 90 sec, with zero policy violations</li>
+      <li>Co-authored TR-069 security hardening guide adopted by <strong>20+ vendors</strong>—closed XSS and credential-leak CVEs pre-production</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Let’s Engineer Infrastructure That Outlives Its Roadmap</h2>
+    <div class="contact-bar">
+     
+      <div class="contact-item">💡​ <a href="https://mohamedibrahimi.netlify.app" target="_blank">Portfolio</a></div>
+    </div>
+  </div>
+<div class="section">
+  <div class="highlight-box" style="text-align: center; border-left: none; padding: 2.2rem 2rem;">
+    <h2 style="margin-bottom: 1rem; font-size: 1.55rem;">Ready to Future-Proof Your Network?</h2>
+    <p style="font-size: 1.12rem; max-width: 650px; margin: 0 auto 1.6rem; color: var(--text);">
+      Let’s align on your biggest infrastructure challenge , just actionable insight.
+    </p>
+    <p style="font-size: 1.15rem; font-weight: 600; color: var(--accent); margin-bottom: 1.4rem;">
+      How about a quick 20-minute call today?
+    </p>
+    <div class="contact-bar" style="justify-content: center; flex-wrap: wrap; gap: 1.2rem;">
+      <div class="contact-item">
+        📱 <a href="https://wa.me/601127246607">+60 11-27246607</a>
+      </div>
+      <div class="contact-item">
+        📱 <a href="https://wa.me/201023977067">+20 102-3977067</a>
+      </div>
+      <div class="contact-item">
+        ✉️ <a href="mailto:mohamed.a.s.ibrahim.9.2.i@gmail.com?subject=Quick%20Call%20Request">Email to Schedule</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <footer>
+    B.Eng (Electronics & Communications) • ITIL 4 Certified • Cisco CCNP-equivalent depth • Arabic (Native) • English (Professional)
+  </footer>
+
+</body>
+</html>
